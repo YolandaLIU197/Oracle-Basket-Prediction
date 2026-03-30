@@ -1,0 +1,22 @@
+# GRNN Base Configuration
+# Base settings for GRNN variants
+
+base_config: "base/mitgnn_base.yaml"
+
+# Model Configuration (GRNN extensions)
+model:
+  variant: "grnn"
+  
+  # GRNN-specific defaults
+  grnn:
+    rnn_hidden_dim: 64
+    rnn_num_layers: 1
+    sequence_max_length: 10
+    rnn_type: "LSTM"
+    sequential_weight: 1.0
+
+# Data Configuration (GRNN paths)
+data:
+  data_path: "/Users/frank.shi/Documents/columbia_project/BasketPrediction/data/grnn" # for frank's laptop
+  # data_path: "/Users/frank.shi/Documents/columbia_project/BasketPrediction/data/grnn" # for frank's laptop
+  # data_path: "/content/torch_archive/data/grnn" # for colab
